@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlayBox Mobile — FIFA 19 Android & Mobile Gaming</title>
+  <style>
+    :root {
+      --bg: #0A0E17;
+      --card: #111827;
+      --cyan: #38F2FF;
+      --purple: #B66BFF;
+      --text: #F1F5F9;
+      --muted: #94A3B8;
+      --border: rgba(56, 242, 255, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px 48px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+      padding-top: 12px;
+    }
+
+    .brand {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(90deg, var(--cyan), var(--purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .cta-primary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: linear-gradient(90deg, var(--cyan), var(--purple));
+      color: #0A0E17;
+      font-weight: 800;
+      font-size: 1.05rem;
+      text-decoration: none;
+      margin-bottom: 12px;
+      box-shadow: 0 0 24px rgba(56, 242, 255, 0.25);
+    }
+
+    .cta-secondary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--cyan);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      margin-bottom: 28px;
+    }
+
+    .section-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 24px;
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .steps {
+      list-style: none;
+      counter-reset: step;
+    }
+
+    .steps li {
+      counter-increment: step;
+      display: flex;
+      gap: 12px;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .steps li:last-child {
+      margin-bottom: 0;
+    }
+
+    .steps li::before {
+      content: counter(step);
+      min-width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: rgba(182, 107, 255, 0.18);
+      color: var(--purple);
+      font-weight: 700;
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      border-radius: 10px;
+      background: var(--card);
+      border: 1px solid rgba(182, 107, 255, 0.25);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .link-btn.full {
+      grid-column: span 2;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">PLAYBOX MOBILE</div>
+      <p class="tagline">FIFA 19 Android, setups &amp; direct file drops — no ads, no clutter.</p>
+    </header>
+
+    <a href="https://t.me/PlayBoxMobile" target="_blank" rel="noopener" class="cta-primary">
+      Join Telegram Channel
+    </a>
+    <a href="https://t.me/PlayBoxBackup" target="_blank" rel="noopener" class="cta-secondary">
+      Join Backup Channel
+    </a>
+
+    <div class="section-title">Featured Setup</div>
+    <div class="card">
+      <h2>FIFA 19 Android (120 FPS)</h2>
+      <p>Grab the APK, data files, and launcher config straight from the pinned post on Telegram.</p>
+      <ol class="steps">
+        <li>Install the APK file first.</li>
+        <li>Extract the archive with ZArchiver and paste the game folder.</li>
+        <li>Grant all permissions (including notifications).</li>
+        <li>Set graphics to Ultra, raise limit to 120 FPS, and hit Play.</li>
+      </ol>
+    </div>
+
+    <div class="section-title">Connect &amp; Support</div>
+    <div class="links-grid">
+      <a href="https://t.me/PlayBoxMobilesup" target="_blank" rel="noopener" class="link-btn full">
+        Telegram Support (@PlayBoxMobilesup)
+      </a>
+      <a href="https://www.instagram.com/playbox_mobile?lqvp=MWsyaDI4d3lnN2tvdw==" target="_blank" rel="noopener" class="link-btn">
+        Instagram
+      </a>
+      <a href="https://www.tiktok.com/@centre.cb?_r=1&_t=ZS-9CdepfpjraX" target="_blank" rel="noopener" class="link-btn">
+        TikTok
+      </a>
+    </div>
+
+    <footer>
+      PlayBox Mobile · Direct Telegram Drops
+    </footer>
+  </div>
+</body>
+</html>
