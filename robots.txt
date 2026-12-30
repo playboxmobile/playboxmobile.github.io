@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://playboxmobile.github.io/sitemap.xml

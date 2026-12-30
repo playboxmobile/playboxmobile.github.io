@@ -1,0 +1,223 @@
+[
+  {
+    "slug": "red-dead-redemption",
+    "title": "Red Dead Redemption",
+    "subtitle": "Experience John Marston's legendary open-world Western adventure right on Android.",
+    "teaser": "Explore the wild American frontier with horse riding, gunfights, Dead Eye slow-motion, and a gripping story campaign on mobile.",
+    "date": "2026-12-30",
+    "readTime": "5 min read",
+    "banner": "assets/img/rdr-banner.jpg",
+    "categories": ["Open World", "Action", "Story"],
+    "tags": ["Western", "Offline", "Controller"],
+    "keywords": ["rdr", "red dead", "red dead redemption", "john marston", "rockstar", "western", "cowboy", "android", "mobile"],
+    "gameLink": "https://t.me/PlayBoxMobile",
+    "gameLinkNote": "Replace gameLink above with the exact Telegram message link for Red Dead Redemption (e.g. https://t.me/PlayBoxMobile/123).",
+    "specs": {
+      "genre": "Open-World Action Adventure",
+      "size": "~3.5 – 6.2 GB",
+      "platform": "Android 11+ (64-bit ARM)",
+      "mode": "Offline Story Campaign",
+      "developer": "Rockstar San Diego (2010)"
+    },
+    "overview": [
+      "Red Dead Redemption is widely considered one of the greatest open-world story games ever made. Originally released for consoles, its gritty desert frontier, unforgettable soundtrack, and cinematic gunplay now make it one of the most requested titles among mobile gamers.",
+      "Playing it on Android puts three huge territories—New Austin, Nuevo Paraíso, and West Elizabeth—right in your pocket. Whether you want to chase bounties, play poker in dusty saloons, hunt wild animals, or follow the emotional main campaign, there is always something happening beyond the next ridge."
+    ],
+    "storyGameplay": [
+      "You step into the boots of John Marston, a former outlaw whose past catches up with him when federal agents force him to track down the remaining members of his old gang. The writing balances sharp humor, tense standoffs, and memorable side characters who make the frontier feel alive.",
+      "Gameplay mixes responsive third-person shooting with the iconic Dead Eye targeting system—slowing time so you can paint multiple targets before unleashing rapid shots. Between missions, horseback travel feels weighty and natural, with dynamic weather, day-night lighting, and random encounters around every trail."
+    ],
+    "keyFeatures": [
+      "Full open-world Western map spanning deserts, canyons, frontier towns, and snowy mountain passes.",
+      "Iconic Dead Eye slow-motion targeting mechanic for cinematic gunfights and duels.",
+      "Rich side activities including bounty hunting, stagecoach ambushes, horse taming, hunting, and mini-games.",
+      "Honor and Fame system that changes how townspeople, lawmen, and NPCs react to John Marston.",
+      "Customizable touch layout plus full Bluetooth controller support for console-like aiming.",
+      "Offline single-player story mode so you can play anywhere without constant mobile data."
+    ],
+    "tipsControls": [
+      "Use a Bluetooth controller if you have one—physical triggers and analog sticks make horseback shooting and Dead Eye way smoother than glass controls.",
+      "If playing on touch controls, enable light aim-assist and slightly increase camera sensitivity in settings so tracking moving targets stays effortless.",
+      "Save manually at campfires or safehouses after finishing tough bounties or rare hunts so you never lose progress.",
+      "Whistle to summon your horse immediately instead of running long distances on foot, and watch your stamina bar while galloping to avoid getting thrown."
+    ],
+    "requirements": [
+      "OS: Android 11 or newer (64-bit processor required).",
+      "RAM: 6 GB minimum recommended (8 GB+ gives much smoother frame pacing and fewer reloads).",
+      "Chipset: Snapdragon 7/8 series or modern Dimensity chips handle higher resolution well; budget GPUs should run at 30 FPS.",
+      "Storage: Keep at least 2 GB of free extra space beyond the game files for extraction and smooth shader caching.",
+      "Thermal Tip: Long desert scenes push mobile GPUs—drop shadows or resolution scale one step down if your phone starts warming up."
+    ],
+    "installation": [
+      "Make sure your phone has enough free storage space before downloading the files.",
+      "Tap the Game Link button at the bottom of this page to open the official PlayBox Mobile Telegram post for this release.",
+      "Download the listed package files directly from the Telegram message and follow the pinned instructions attached to that post.",
+      "Allow extra time on first launch while shaders compile—short stutters during the first minute are normal and smooth out once cached.",
+      "Adjust graphics, FPS cap, and controller or touch button positions before starting your first mission."
+    ],
+    "faq": [
+      {
+        "q": "Does Red Dead Redemption work offline on Android?",
+        "a": "Yes—once installed and launched, the single-player story campaign runs offline without needing an active internet connection."
+      },
+      {
+        "q": "Can I use a PS4, PS5, or Xbox controller?",
+        "a": "Yes. Pair your Bluetooth controller in Android settings before opening the game and map or verify the buttons inside the controls menu."
+      },
+      {
+        "q": "Why does the game stutter during the first few minutes?",
+        "a": "That happens while your phone compiles graphics shaders for the first time. After a minute or two of riding around, frame pacing stabilizes noticeably."
+      },
+      {
+        "q": "Where is the game link?",
+        "a": "Scroll to the bottom of this guide and tap the glowing \"Game Link\" button to jump straight to the Telegram post."
+      }
+    ]
+  },
+  {
+    "slug": "need-for-speed-most-wanted",
+    "title": "Need for Speed: Most Wanted",
+    "subtitle": "High-speed street racing, intense police chases, and classic tuner culture on Android.",
+    "teaser": "Outrun ruthless cop roadblocks, climb the Blacklist ladder, and tear through rain-soaked city highways with arcade drift physics.",
+    "date": "2026-12-28",
+    "readTime": "4 min read",
+    "banner": "assets/img/nfsmw-banner.jpg",
+    "categories": ["Racing", "Action"],
+    "tags": ["Arcade", "Offline", "Low-End Friendly"],
+    "keywords": ["nfs", "need for speed", "most wanted", "racing", "cars", "drift", "police chase", "blacklist", "android", "mobile"],
+    "gameLink": "https://t.me/PlayBoxMobile",
+    "gameLinkNote": "Replace gameLink above with the exact Telegram message link for Need for Speed: Most Wanted.",
+    "specs": {
+      "genre": "Arcade Street Racing",
+      "size": "~2.0 – 3.5 GB",
+      "platform": "Android 9+ (64-bit ARM)",
+      "mode": "Offline Career & Quick Race",
+      "developer": "EA Black Box / Criterion"
+    },
+    "overview": [
+      "Need for Speed: Most Wanted remains the gold standard of arcade street racing. Instead of dry track simulations, it throws you straight into adrenaline-soaked highway sprints, neon rain reflections, roaring exhaust notes, and chaotic multi-unit police pursuits.",
+      "Its fast pick-up-and-play structure makes it ideal for mobile phones—you can knock out a sprint race or escape a five-minute pursuit on a quick break, then jump right back into upgrading your garage."
+    ],
+    "storyGameplay": [
+      "Your goal is simple: build reputation, defeat rival drivers, and climb to the top of the street racing ladder while the city police throw cruisers, SUVs, and spike strips into your path.",
+      "Handling hits that sweet spot between grippy speed and forgiving drifts. Tapping the handbrake kicks your rear bumper smoothly around tight hairpins, while well-timed nitro bursts launch you out of corners and straight through police roadblocks."
+    ],
+    "keyFeatures": [
+      "Thrilling open-road street races across highways, industrial docks, and downtown boulevards.",
+      "Escalating police heat system with roadblocks, flanking tactics, and dramatic pursuit breakers.",
+      "Iconic garage progression letting you unlock, tune, and customize performance upgrades.",
+      "Punchy sense of speed with crisp motion blur, rain reflections, and classic engine audio.",
+      "Works smoothly with tilt, touch buttons, or external Bluetooth gamepads.",
+      "Lightweight storage footprint compared to modern heavy open-world games."
+    ],
+    "tipsControls": [
+      "Switch steering to manual touch buttons or a gamepad—tilt steering feels fun at first, but button steering gives far cleaner control when dodging spike strips.",
+      "Save a sliver of nitro specifically for smashing through the back end of police roadblocks, where cruisers are lightest.",
+      "Use pursuit breakers marked on the minimap to wipe out pursuing units instantly when heat levels climb.",
+      "Keep drifting angles shallow on wide corners so you preserve exit speed instead of scrubbing momentum."
+    ],
+    "requirements": [
+      "OS: Android 9 or higher.",
+      "RAM: 4 GB minimum (6 GB+ keeps background apps from closing the game).",
+      "Chipset: Runs smoothly on most mid-range Snapdragon and Dimensity processors.",
+      "Storage: Around 4 GB free space recommended for smooth install and cache.",
+      "Battery Tip: Locking frame rate to 30 or 60 FPS reduces heat dramatically during long pursuit sessions."
+    ],
+    "installation": [
+      "Verify you have enough free space in internal storage before starting.",
+      "Tap the Game Link button at the bottom of this post to open the Telegram release message.",
+      "Follow the step-by-step instructions pinned directly in that Telegram post.",
+      "Open the game, choose your preferred steering option (buttons, tilt, or controller), and adjust audio levels.",
+      "Start with a quick sprint race to test smoothness before diving into longer police chases."
+    ],
+    "faq": [
+      {
+        "q": "Is it good for mid-range or older Android phones?",
+        "a": "Yes. Compared to newer 6 GB+ console ports, racing games in this class scale nicely and run smoothly on most 4 GB–6 GB RAM phones."
+      },
+      {
+        "q": "Can I play completely offline?",
+        "a": "Yes—career races and police pursuits work offline after setup."
+      },
+      {
+        "q": "Where do I get the game?",
+        "a": "Scroll down and tap the \"Game Link\" button to open the PlayBox Mobile Telegram post."
+      }
+    ]
+  },
+  {
+    "slug": "fifa-19-android",
+    "title": "FIFA 19",
+    "subtitle": "Offline console-style football on Android with Arabic commentary and controller support.",
+    "teaser": "Play full 11v11 matches offline in ~6 GB with authentic stadium atmosphere, Arabic commentary, and expanding MediaTek/Mali support.",
+    "date": "2026-12-27",
+    "readTime": "4 min read",
+    "banner": "assets/img/fifa19-banner.jpg",
+    "categories": ["Sports"],
+    "tags": ["Football", "Offline", "Arabic Commentary"],
+    "keywords": ["fifa", "fifa 19", "football", "soccer", "android", "port", "offline", "arabic commentary", "s25 ultra", "mediatek", "mali"],
+    "gameLink": "https://t.me/PlayBoxMobile",
+    "gameLinkNote": "Replace gameLink above with the exact Telegram message link for FIFA 19.",
+    "specs": {
+      "genre": "Football / Sports Simulation",
+      "size": "~6 GB",
+      "platform": "Android 11+ (64-bit ARM)",
+      "mode": "Offline (11v11 Matches)",
+      "developer": "EA Sports (2018)"
+    },
+    "overview": [
+      "If you are tired of online-only mobile football games packed with microtransactions and sluggish servers, FIFA 19 on Android brings back classic console-style offline football right in your hand.",
+      "Running natively on Android rather than through cloud streaming, it delivers full 11v11 matches, crisp stadium lighting, authentic club kits, and smooth gameplay in a compact ~6 GB package."
+    ],
+    "storyGameplay": [
+      "FIFA 19 captures the golden era of football video games—packed with legendary squads, Champions League night atmosphere, tight dribbling responsiveness, and dynamic shooting physics.",
+      "Whether you prefer quick kick-off rivalries, building custom lineups, or listening to energetic Arabic match commentary while scoring late winners, the experience feels remarkably close to sitting in front of a TV console."
+    ],
+    "keyFeatures": [
+      "Full 11v11 offline football matches with zero cloud-streaming lag or internet requirement.",
+      "Compact ~6 GB footprint compared to bloated modern console installs.",
+      "Arabic commentary option included for authentic high-energy match immersion.",
+      "Tested running smoothly on flagship devices like the Samsung Galaxy S25 Ultra.",
+      "Recent community builds expand compatibility for MediaTek and Mali GPU smartphones.",
+      "Playable with both on-screen touch controls and Bluetooth gamepads."
+    ],
+    "tipsControls": [
+      "Pair a mobile telescopic controller or Bluetooth gamepad for far sharper through-balls, skill moves, and manual defending.",
+      "If using touch controls, practice timing passes early and avoid holding sprint continuously so your attackers keep tighter ball control.",
+      "Enable Classic camera view at medium zoom to spot overlapping wingers and open passing lanes across the pitch.",
+      "Close heavy background apps before launching so Android gives maximum memory to the match engine."
+    ],
+    "requirements": [
+      "OS: Android 11 or newer (64-bit).",
+      "RAM: 6 GB minimum (8 GB+ recommended for smooth menus and high-speed matches).",
+      "Chipset: Flagship Snapdragon runs best (tested on Galaxy S25 Ultra); newer updates add MediaTek/Mali support.",
+      "Storage: At least 8 GB free space before unpacking (~6 GB game size).",
+      "Audio: Headphones make the stadium chants and Arabic commentary pop."
+    ],
+    "installation": [
+      "Confirm you have at least 8 GB of free storage available.",
+      "Tap the Game Link button below to jump straight to the PlayBox Mobile Telegram post for FIFA 19.",
+      "Download the files and follow the setup notes attached to that Telegram message.",
+      "Launch once with no background downloads running so assets load cleanly.",
+      "Pick your commentary language, tweak camera angle and controls, and jump into kick-off."
+    ],
+    "faq": [
+      {
+        "q": "Is this cloud gaming or real offline Android gameplay?",
+        "a": "It runs offline directly on your Android device—no cloud queue, no subscription, and no Wi-Fi required while playing."
+      },
+      {
+        "q": "Does it work on MediaTek / Mali phones?",
+        "a": "Performance is best on flagship Snapdragon devices like the Galaxy S25 Ultra, and newer community updates have added improved MediaTek and Mali GPU support."
+      },
+      {
+        "q": "Is Arabic commentary included?",
+        "a": "Yes, Arabic match commentary is available in this release."
+      },
+      {
+        "q": "Where do I get the files?",
+        "a": "Scroll down and tap the \"Game Link\" button to open the official Telegram message."
+      }
+    ]
+  }
+]
